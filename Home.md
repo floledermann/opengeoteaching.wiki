@@ -10,7 +10,7 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 
 ### Meta
 
-- Topic template page
+- [[Topic template page]]
 - FAQs (not yet)
 
 ### Foundations outside of the geo domain
@@ -30,6 +30,7 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 
 - Models for geographic information
   - Vector model
+    - Entities, properties, fields, attributes, ...
   - Topological vector model
   - Raster model
   - Point clouds
@@ -54,6 +55,9 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 
 ### Data visualization & advanced symbology
 
+- ...
+- Dynamic symbology basics (e.g. QGIS expressions)
+
 ### GIS operators and analysis
 
 ### Automating workflows
@@ -66,3 +70,7 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 
 - [Automating GIS Processes](https://autogis-site.readthedocs.io/en/latest/), University of Helsinki, Finland
 - [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07), Florian Ledermann, TU Wien, Austria (TOC only)
+
+## Contributors
+
+- [Florian Ledermann](https://cartography.tuwien.ac.at/florian-ledermann/), TU Wien
