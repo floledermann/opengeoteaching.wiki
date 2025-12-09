@@ -11,6 +11,7 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 ### Meta
 
 - Topic template page
+- FAQs (not yet)
 
 ### Foundations outside of the geo domain
 
@@ -54,6 +55,8 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 ### Data visualization & advanced symbology
 
 ### GIS operators and analysis
+
+### Automating workflows
 
 ---
 
