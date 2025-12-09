@@ -4,7 +4,7 @@ The ultimate goal is to have a comprehensive list of topics that each contains a
 
 Each topic should be covered (if applicable) for at least 3 platforms: QGIS, ESRI and command line/Python scripting.
 
-As a start, we will compile a comprehensive TOC as well as existing resources (videos, tutorials) for each of the entries.
+As a start, the goal is to compile a comprehensive TOC as well as existing resources (videos, tutorials) for each of the entries.
 
 ## Table of contents
 
