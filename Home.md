@@ -46,12 +46,20 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 
 - GIS projects and data files
 - Layers and symbology fundamentals
-- 
+- Checking / setting CRS & reprojecting data
+- Vector layer symbology
 
+### Data creation & editing
+
+### Data visualization & advanced symbology
+
+### GIS operators and analysis
+
+---
 
 ## Related resources
 
 (add these to the matching chapters)
 
 - [Automating GIS Processes](https://autogis-site.readthedocs.io/en/latest/), University of Helsinki, Finland
-- [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07), Florian Ledermann, TU Wien, Austria
+- [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07), Florian Ledermann, TU Wien, Austria (TOC only)
