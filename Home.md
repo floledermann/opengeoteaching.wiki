@@ -1,0 +1,57 @@
+A collection of open resources for teaching GIS/Geoinformation/Geovisualization foundations.
+
+The ultimate goal is to have a comprehensive list of topics that each contains a full written script for a tutorial video, plus a video produced using the script. The envisioned workflow is to have an automated tool generate speech from the script, and (manually) produce a screen recording to go along with the generated audio track.
+
+Each topic should be covered (if applicable) for at least 3 platforms: QGIS, ESRI and command line/Python scripting.
+
+As a start, we will compile a comprehensive TOC as well as existing resources (videos, tutorials) for each of the entries.
+
+## Table of contents
+
+### Meta
+
+- Topic template page
+
+### Foundations outside of the geo domain
+
+(e.g. see this document on [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07) )
+
+### Spatial information
+
+- Coordinate Systems
+  - Cartesian coordinates
+  - Spherical coordinates
+  - Geographic / geodesic coordinates
+
+- Map projections
+
+- Coordinate Reference Systems
+
+- Models for geographic information
+  - Vector model
+  - Topological vector model
+  - Raster model
+  - Point clouds
+  - 3D vector models
+
+- Provisioning geographic information
+  - File formats
+    - GPKG
+    - SHP
+  - Geodata services
+    - WFS
+    - WMS/WMTS
+
+### GIS fundamentals
+
+- GIS projects and data files
+- Layers and symbology fundamentals
+- 
+
+
+## Related resources
+
+(add these to the matching chapters)
+
+[Automating GIS Processes](https://autogis-site.readthedocs.io/en/latest/), University of Helsinki, Finland
+
