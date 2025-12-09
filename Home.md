@@ -2,7 +2,7 @@ A collection of open resources for teaching GIS/Geoinformation/Geovisualization 
 
 The ultimate goal is to have a comprehensive list of topics that each contains a full written script for a tutorial video, plus a video produced using the script. The envisioned workflow is to have an automated tool generate speech from the script, and (manually) produce a screen recording to go along with the generated audio track.
 
-Each topic should be covered (if applicable) for at least 3 platforms: QGIS, ESRI and command line/Python scripting.
+Each topic should be covered (if applicable) for at least 3 platforms: QGIS, command line/Python scripting, and ESRI (preference should be given to open platforms).
 
 As a start, the goal is to compile a comprehensive TOC as well as existing resources (videos, tutorials) for each of the entries.
 
