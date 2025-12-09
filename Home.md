@@ -83,6 +83,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 - [Automating GIS Processes](https://autogis-site.readthedocs.io/en/latest/), University of Helsinki, Finland
 - [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07), Florian Ledermann, TU Wien, Austria (TOC only)
+- [GIS&T Body of Knowledge](https://gistbok-topics.ucgis.org/UCGIS)
 
 ## Contributors
 
