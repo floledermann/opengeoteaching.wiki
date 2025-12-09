@@ -32,6 +32,7 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
   - Vector model
     - Entities, properties, fields, attributes, ...
   - Topological vector model
+    - The OpenStreetMap data model
   - Raster model
   - Point clouds
   - 3D vector models
@@ -40,9 +41,15 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
   - File formats
     - GPKG
     - SHP
+    - GeoTIFF
   - Geodata services
     - WFS
     - WMS/WMTS
+  - More file formats
+    - GeoJSON
+    - TopoJSON
+    - OSM
+    - ...
 
 ### GIS fundamentals
 
@@ -61,6 +68,12 @@ As a start, we will compile a comprehensive TOC as well as existing resources (v
 ### GIS operators and analysis
 
 ### Automating workflows
+
+### Geodatabases
+
+### Web maps and online map services
+
+### OpenStreetMap
 
 ---
 
