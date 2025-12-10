@@ -11,6 +11,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 ### Meta
 
 - [[Subtopic page template]]
+- [[Tools for video production]]
 - FAQs (not yet)
 
 ### Foundations outside of the geo domain / Computer literacy
