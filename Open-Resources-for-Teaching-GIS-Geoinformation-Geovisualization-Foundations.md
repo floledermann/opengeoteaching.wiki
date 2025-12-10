@@ -62,7 +62,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### Data visualization & advanced symbology
 
-- ...
+- Layer ordering, feature order within layer, symbol levels
 - Dynamic symbology basics (e.g. QGIS expressions)
 
 ### GIS operators and analysis
