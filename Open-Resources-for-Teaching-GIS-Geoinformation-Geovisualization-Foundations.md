@@ -67,7 +67,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### GIS operators and analysis
 
-### Automating workflows
+### Automating workflows, teamwork & reproducibility
 
 ### Geodatabases
 
