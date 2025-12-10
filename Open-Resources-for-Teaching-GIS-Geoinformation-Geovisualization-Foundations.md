@@ -100,7 +100,12 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 - Map layout
   - Auxiliary map elements
-
+  - Layout basics, grids
+  - Map legend
+- Producing maps for screens
+  - PDF vs. image output
+  - Resolution, minimum dimensions
+- Producing printed maps
 
 ---
 
