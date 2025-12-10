@@ -94,6 +94,12 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
   - Acquiring OSM data
   - Tools for OSM data
 
+### Map design and production
+
+- Map layout
+  - Auxiliary map elements
+
+
 ---
 
 ## Related resources
