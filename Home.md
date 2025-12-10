@@ -10,7 +10,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### Meta
 
-- [[Topic template page]]
+- [[Subtopic page template]]
 - FAQs (not yet)
 
 ### Foundations outside of the geo domain
