@@ -72,6 +72,19 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### Geodatabases
 
+- Database fundamentals
+  - Tables & Relations
+  - SQL
+  - Indexes
+  - sqlite
+  - Postgres
+  - Other products: Oracle, ... ?
+- Spatial databases
+  - Spatial data types
+  - Spatial queries
+  - spatialite, geopackage
+  - Spatial indexes
+
 ### Web maps and online map services
 
 ### Data sources
