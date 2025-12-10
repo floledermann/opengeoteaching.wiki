@@ -1,10 +1,10 @@
 ## Goal & Scope
 
-Use this template for creating topic pages. In this first section, describe the scope of the topic and potential learning outcomes.
+*Use this template for creating topic pages. In this first section, describe the scope of the topic and potential learning outcomes.*
 
 ## Prerequisites
 
-Link to other topic pages that should be understood before starting this topic.
+*Link to other topic pages that should be understood before starting this topic.*
 
 ## Theoretical Background
 
