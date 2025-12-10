@@ -13,7 +13,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 - [[Subtopic page template]]
 - FAQs (not yet)
 
-### Foundations outside of the geo domain
+### Foundations outside of the geo domain / Computer literacy
 
 (e.g. see this document on [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07) )
 
