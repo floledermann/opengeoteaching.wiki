@@ -56,6 +56,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### GIS fundamentals
 
+- Software installation
 - GIS projects and data files
 - Layers and symbology fundamentals
 - Checking / setting CRS & reprojecting data
