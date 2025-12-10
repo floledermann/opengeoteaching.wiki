@@ -76,6 +76,9 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 ### Data sources
 
 - OpenStreetMap
+  - Data model & VGI data creation
+  - Acquiring OSM data
+  - Tools for OSM data
 
 ---
 
