@@ -73,7 +73,9 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 
 ### Web maps and online map services
 
-### OpenStreetMap
+### Data sources
+
+- OpenStreetMap
 
 ---
 
