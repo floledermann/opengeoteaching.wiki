@@ -14,7 +14,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
 - [[Tools for video production]]
 - FAQs (not yet)
 
-### Foundations outside of the geo domain / Computer literacy
+### Fundamental skills outside of the geo domain / Computer literacy
 
 (e.g. see this document on [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07) )
 
@@ -54,7 +54,7 @@ As a start, the goal is to compile a comprehensive TOC as well as existing resou
     - OSM
     - ...
 
-### GIS fundamentals
+### GIS fundamental skills
 
 - Software installation
 - GIS projects and data files
