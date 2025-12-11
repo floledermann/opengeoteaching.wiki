@@ -29,7 +29,7 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 
 - Map projections
 
-- Coordinate Reference Systems
+- Coordinate Reference Systems & EPSG Codes
 
 Above three items are covered in this FOSSGIS 2023 talk by [Javier Jimenez Shaw – Introduction to Coordinate Systems](https://media.ccc.de/v/fossgis2023-23413-introduction-to-coordinate-systems#t=79)
 
