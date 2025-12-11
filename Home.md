@@ -12,7 +12,7 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 
 - [[Subtopic page template]]
 - [[Tools for video production]]
-- FAQs (not yet)
+- FAQs (not yet ;) )
 
 ### Fundamental skills outside of the geo domain / Computer literacy
 
