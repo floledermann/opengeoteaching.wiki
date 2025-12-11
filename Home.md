@@ -31,6 +31,8 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 
 - Coordinate Reference Systems
 
+Above three items are covered in this FOSSGIS 2023 talk by [Javier Jimenez Shaw – Introduction to Coordinate Systems](https://media.ccc.de/v/fossgis2023-23413-introduction-to-coordinate-systems#t=79)
+
 - Models for geographic information
   - Vector model
     - Entities, properties, fields, attributes, ...
@@ -49,6 +51,7 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
     - WFS
     - WMS/WMTS
   - More file formats
+    - WKT
     - GeoJSON
     - TopoJSON
     - OSM
