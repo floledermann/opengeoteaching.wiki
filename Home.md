@@ -23,9 +23,6 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 *(This is mostly theoretical knowledge, not even sure if this is within the scope of this project. Still, these are necessary prerequisites for understanding the practical tutorials imo. -- FL)*
 
 - Coordinate Systems
-  - Cartesian coordinates
-  - Spherical coordinates
-  - Geographic / geodesic coordinates
 
 - Map projections
 
