@@ -28,7 +28,7 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 
 - Coordinate Reference Systems & EPSG Codes
 
-Above three items are covered in this FOSSGIS 2023 talk by [Javier Jimenez Shaw – Introduction to Coordinate Systems](https://media.ccc.de/v/fossgis2023-23413-introduction-to-coordinate-systems#t=79)
+Above three items are covered in the FOSSGIS 2023 talk by [Javier Jimenez Shaw – Introduction to Coordinate Systems](https://media.ccc.de/v/fossgis2023-23413-introduction-to-coordinate-systems#t=79)
 
 - Models for geographic information
   - Vector model
