@@ -59,7 +59,12 @@ Above three items are covered in this FOSSGIS 2023 talk by [Javier Jimenez Shaw 
 
 ### GIS fundamental skills
 
-- Software installation
+- Software installation / Platforms
+  - QGIS
+  - Python
+  - Containers
+  - Notebooks
+  - ESRI
 - GIS projects and data files
 - Layers and symbology fundamentals
 - Checking / setting CRS & reprojecting data
