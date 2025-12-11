@@ -1,4 +1,4 @@
-# A collection of open resources for teaching **foundational practical knowledge in GIS/Geoinformation/Geovisualization**
+# A collection of open resources for teaching **foundational practical skills in GIS/Geoinformation/Geovisualization**
 
 The ultimate goal is to have a comprehensive list of topics that each contains a full written script for a tutorial video, plus a video produced using the script. The envisioned workflow is to have an automated tool generate speech from the script, and (manually) produce a screen recording to go along with the generated audio track. This should result in a manageable workflow for producing and, importantly, updating the videos.
 
