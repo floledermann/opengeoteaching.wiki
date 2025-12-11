@@ -18,7 +18,7 @@ As a start, the goal is to compile a comprehensive TOC as well as links to exist
 
 (e.g. see this document on [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07) )
 
-### Spatial information foundations
+### Fundamental theoretical knowledge for working with geodata
 
 *(This is mostly theoretical knowledge, not even sure if this is within the scope of this project. Still, these are necessary prerequisites for understanding the practical tutorials imo. -- FL)*
 
