@@ -6,13 +6,13 @@ Each topic should be covered (if applicable) for at least 3 platforms: QGIS, com
 
 As a start, the goal is to compile a comprehensive TOC as well as links to existing resources (videos, tutorials) for each of the entries.
 
-## Table of contents
-
-### Meta
+#### Meta
 
 - [[Subtopic page template]]
 - [[Tools for video production]]
 - FAQs (not yet ;) )
+
+## Table of contents
 
 ### Fundamental skills outside of the geo domain / Computer literacy
 
