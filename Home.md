@@ -123,6 +123,10 @@ Above three items are covered in the FOSSGIS 2023 talk by [Javier Jimenez Shaw â
 - [Automating GIS Processes](https://autogis-site.readthedocs.io/en/latest/), University of Helsinki, Finland
 - [Computer Literacy for Geosciences](https://gist.github.com/floledermann/a6b53f0493e9c25cb59b289daf428c07), Florian Ledermann, TU Wien, Austria (TOC only)
 - [GIS&T Body of Knowledge](https://gistbok-topics.ucgis.org/UCGIS)
+- [OpenCourseWare for GIS](https://courses.gisopencourseware.org/course/)
+- [Video Tutorials](https://courses.gisopencourseware.org/course/view.php?id=8)
+- [GIS learning resources](https://courses.gisopencourseware.org/course/view.php?id=18)
+- [A Gentle Introduction to GIS (QGIS)](https://docs.qgis.org/3.40/en/docs/gentle_gis_introduction/index.html)
 
 ## Contributors
 
